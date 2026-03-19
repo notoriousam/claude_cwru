@@ -1,0 +1,71 @@
+{
+  "split_type": "TRUE_faultsize_holdout_v15",
+  "train_configs": [
+    "Normal",
+    "IR_014",
+    "IR_007",
+    "OR_021",
+    "OR_014",
+    "Ball_021",
+    "Ball_007"
+  ],
+  "val_configs": [
+    "Ball_014",
+    "IR_021",
+    "Normal",
+    "OR_007"
+  ],
+  "val_frac_per_type": 0.3333333333333333,
+  "seed": 42,
+  "counts": {
+    "train_total": 5494,
+    "val_total": 3997,
+    "train_stage1": {
+      "Normal": 816,
+      "Fault": 4678
+    },
+    "val_stage1": {
+      "Normal": 816,
+      "Fault": 3181
+    }
+  },
+  "stage1": {
+    "best_acc": 1.0,
+    "best_loss": 5.966615390207153e-06
+  },
+  "stage2": {
+    "best_acc": 0.8928009867668152,
+    "best_loss": 0.24801549315452576,
+    "multi_seed_mean": 0.8790736595789591,
+    "multi_seed_std": 0.012310779819987974,
+    "seeds": [
+      42,
+      123,
+      999
+    ],
+    "per_seed_accs": [
+      0.8629361987113953,
+      0.8928009867668152,
+      0.881483793258667
+    ]
+  },
+  "v15_changes": {
+    "window_size": 8192,
+    "hop_size": 2048,
+    "delta_hz": 8.0,
+    "features_per_channel": 42,
+    "total_features": 84,
+    "cosine_lr": true,
+    "amp_aug_range": [
+      0.1,
+      10.0
+    ],
+    "multi_seed_runs": 3,
+    "rf_baseline_stage2_acc": 0.6642565231059415,
+    "class_weights_stage2": [
+      1.2474666666666667,
+      0.7266231748990369,
+      1.216328653146126
+    ]
+  }
+}
